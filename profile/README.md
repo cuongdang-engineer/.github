@@ -12,6 +12,8 @@ Every design runs its own **dedicated services**. What all designs need (gateway
 | R2 | [keycloak-identity-server](https://github.com/cuongdang-engineer/keycloak-identity-server) | Login and tokens for test users | One realm, e.g. `flashsale` |
 | R3 | [api-contract](https://github.com/cuongdang-engineer/api-contract) | OpenAPI specs in one Swagger UI | One folder, e.g. `flashsale/` |
 | R4 | [common-lib](https://github.com/cuongdang-engineer/common-lib) | Request context, response envelope, errors, log pattern | Included from source with `includeBuild` |
+| R5 | [observability-stack](https://github.com/cuongdang-engineer/observability-stack) | OTel Collector, Tempo, Prometheus, Loki, Grafana for traces/metrics/logs | Services export to it over OTLP |
+| R6 | [k6-load-test](https://github.com/cuongdang-engineer/k6-load-test) | k6 load test scenarios run through the gateway | One scenario folder, e.g. `flashsale/` |
 
 ## System designs
 
